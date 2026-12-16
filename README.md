@@ -1,6 +1,4 @@
 # Nicole Schiller's Digital Portfolio
-🌎🌍🌏🌎🌍🌏
-
 
 GIScience | Cartography | Remote Sensing
 
